@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://waddleway.com/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image><image:loc>https://waddleway.com/assets/img/games/brightburg-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://waddleway.com/assets/img/games/pingouville-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://waddleway.com/assets/img/games/banco-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://waddleway.com/assets/img/games/fourmis-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://waddleway.com/assets/img/games/objets-trouves-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://waddleway.com/blog/</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://waddleway.com/blog/brightburg-v1-1-et-v1-2/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <image:image><image:loc>https://waddleway.com/assets/img/og/brightburg.jpg</image:loc></image:image>
+  </url>
+</urlset>

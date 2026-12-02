@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Blog WaddleWay</title>
+    <link>https://waddleway.com/blog/</link>
+    <description>Notes de mise à jour, nouveautés et coulisses des jeux WaddleWay : Brightburg, Pingouville, Banco, Fourmis et Objets trouvés.</description>
+    <language>fr</language>
+    <atom:link href="https://waddleway.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Wed, 02 Dec 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Brightburg — Notes de mise à jour v1.1 et v1.2</title>
+      <link>https://waddleway.com/blog/brightburg-v1-1-et-v1-2/</link>
+      <guid isPermaLink="true">https://waddleway.com/blog/brightburg-v1-1-et-v1-2/</guid>
+      <pubDate>Wed, 02 Dec 2026 08:00:00 GMT</pubDate>
+      <description>Brightburg passe en v1.2 : un monde seize fois plus grand, le train, de nouvelles fermes et toute une économie de production, du champ jusqu'au comptoir.</description>
+      <content:encoded><![CDATA[<p>Brightburg passe en v1.2 avec deux grosses mises à jour : un monde seize fois plus grand, le train, de nouvelles fermes et toute une économie de production.</p>
+<p>Ta ville reste exactement comme tu l’as laissée : bâtiments, pièces, niveau et objectifs sont conservés. Le nouveau contenu se débloque au fil des niveaux, donc les joueurs avancés y ont accès tout de suite.</p>
+<h2 id="v1-1-un-monde-a-explorer">v1.1 — Un monde à explorer</h2>
+<p>La v1.1 agrandit le terrain de jeu et rend la gestion de la ville beaucoup plus rapide.</p>
+<h3 id="une-carte-seize-fois-plus-grande">Une carte seize fois plus grande</h3>
+<ul>
+<li>Ta ville devient la Vieille ville, au cœur d’un monde de 16 × 16 sections : prairies, forêts de sapins, collines, un lac et la mer au loin.</li>
+<li>11 quartiers à découvrir, chacun avec sa vocation : Les Prés, le Corridor ferroviaire, Les Vergers, Bord du lac, Zone industrielle, Centre-ville, Quartier du parc, Côte, Les Hauteurs, Aéroport et une île privée.</li>
+<li>Les Prés s’ouvrent au niveau 9. Les autres quartiers arrivent au fil des niveaux et des prochaines mises à jour.</li>
+<li>Un nouveau bouton Carte montre tous les quartiers : touche-en un pour t’y rendre.</li>
+<li>Des panneaux « À vendre » au bord de ton terrain permettent d’acheter la section voisine.</li>
+</ul>
+<h3 id="collecter-et-replanter">Collecter et Replanter</h3>
+<ul>
+<li><strong>Collecter</strong> : un tap ramasse tout ce qui est prêt à l’écran (loyers, caisses des commerces, récoltes) et réapprovisionne les commerces visibles. Dézoome pour couvrir toute la ville d’un coup.</li>
+<li><strong>Replanter</strong> : remplit tous les champs vides en une fois, avec la même culture que la dernière fois ou celle de ton choix.</li>
+<li>Ces deux boutons ronds n’apparaissent que s’il y a quelque chose à faire, avec un compteur.</li>
+</ul>
+<h3 id="s-11-nouveaux-batiments">11 nouveaux bâtiments</h3>
+<section class="table-wrap" tabindex="0" aria-label="Tableau : 11 nouveaux bâtiments"><table>
+<thead>
+<tr>
+<th scope="col">Bâtiment</th>
+<th scope="col">Niveau</th>
+<th scope="col">Ce qu’il apporte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Bungalow</td>
+<td>2</td>
+<td>6 habitants, 30 pièces toutes les 2 min</td>
+</tr>
+<tr>
+<td>Haie</td>
+<td>2</td>
+<td>Décoration, +2 % aux gains proches</td>
+</tr>
+<tr>
+<td>Banc</td>
+<td>3</td>
+<td>Décoration, +3 %</td>
+</tr>
+<tr>
+<td>Café du coin</td>
+<td>4</td>
+<td>Commerce, 570 pièces toutes les 30 min</td>
+</tr>
+<tr>
+<td>Aire de jeux</td>
+<td>5</td>
+<td>+15 places, maisons proches +5 %</td>
+</tr>
+<tr>
+<td>Arrêt de bus</td>
+<td>6</td>
+<td>Maisons et commerces proches +4 %</td>
+</tr>
+<tr>
+<td>Arche fleurie</td>
+<td>6</td>
+<td>Décoration, +6 %</td>
+</tr>
+<tr>
+<td>Maisons en rangée</td>
+<td>7</td>
+<td>25 habitants, 150 pièces toutes les 5 min</td>
+</tr>
+<tr>
+<td>Kiosque à musique</td>
+<td>8</td>
+<td>Décoration, +14 %</td>
+</tr>
+<tr>
+<td>Villa avec jardin</td>
+<td>9</td>
+<td>16 habitants, 450 pièces toutes les 30 min</td>
+</tr>
+<tr>
+<td>Centre communautaire</td>
+<td>9</td>
+<td>+180 places pour les habitants</td>
+</tr>
+</tbody></table></section>
+<p>9 nouveaux objectifs suivent les 14 objectifs d’origine.</p>
+<h3 id="fete-d-hiver-jusqu-au-6-janvier">Fête d’hiver, jusqu’au 6 janvier</h3>
+<ul>
+<li>La neige tombe sur la ville.</li>
+<li>Un onglet Fête dans Construire propose 4 décorations exclusives : sapin de fête, bonhomme de neige, arche lumineuse et patinoire. Elles restent pour toujours.</li>
+<li>5 défis à relever, suivis dans le bandeau bleu, avec des pièces à la clé.</li>
+</ul>
+<h3 id="et-aussi">Et aussi</h3>
+<ul>
+<li>Le jeu parle français et anglais. Il choisit la langue de ton appareil, et tu peux changer dans les réglages.</li>
+<li>Ta partie te suit sur tous tes appareils, et un appareil ne peut plus effacer la progression faite sur un autre.</li>
+<li>Les très grandes villes s’enregistrent sans souci.</li>
+<li>Les bulles rétrécissent quand on dézoome, pour garder la vue d’ensemble lisible.</li>
+</ul>
+<h2 id="v1-2-economie-et-rail">v1.2 — Économie et rail</h2>
+<p>La v1.2 ajoute une vraie chaîne de production, du champ jusqu’au comptoir, et le premier réseau de transport : le train.</p>
+<h3 id="stocks-et-nouvelles-marchandises">Stocks et nouvelles marchandises</h3>
+<ul>
+<li>4 nouvelles marchandises : fruits, farine, lait et fromage.</li>
+<li>Touche le compteur de marchandises en haut de l’écran pour voir tes stocks.</li>
+<li>Les silos (+300 places pour les récoltes) et les chambres froides (+250 places pour les produits frais) agrandissent tes réserves.</li>
+<li>Rien ne se perd : une production qui ne rentre pas attend sur son bâtiment jusqu’à ce qu’il y ait de la place.</li>
+</ul>
+<h3 id="du-champ-au-comptoir">Du champ au comptoir</h3>
+<p>Tes champs nourrissent maintenant des ateliers, qui nourrissent à leur tour de nouveaux commerces.</p>
+<section class="table-wrap" tabindex="0" aria-label="Tableau : Du champ au comptoir"><table>
+<thead>
+<tr>
+<th scope="col">Producteur</th>
+<th scope="col">Niveau</th>
+<th scope="col">Il lui faut</th>
+<th scope="col">Il donne</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Verger</td>
+<td>9</td>
+<td>Des pommiers, plantés une seule fois</td>
+<td>120 fruits toutes les 20 min, sans replanter</td>
+</tr>
+<tr>
+<td>Moulin</td>
+<td>10</td>
+<td>60 marchandises</td>
+<td>40 farine en 10 min</td>
+</tr>
+<tr>
+<td>Ferme laitière</td>
+<td>11</td>
+<td>30 marchandises</td>
+<td>110 lait en 15 min</td>
+</tr>
+<tr>
+<td>Fromagerie</td>
+<td>13</td>
+<td>60 lait</td>
+<td>48 fromage en 20 min</td>
+</tr>
+</tbody></table></section>
+<section class="table-wrap" tabindex="0" aria-label="Tableau : Du champ au comptoir (2)"><table>
+<thead>
+<tr>
+<th scope="col">Commerce</th>
+<th scope="col">Niveau</th>
+<th scope="col">Il lui faut</th>
+<th scope="col">Il rapporte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Primeur</td>
+<td>9</td>
+<td>60 fruits</td>
+<td>500 pièces en 15 min</td>
+</tr>
+<tr>
+<td>Glacier</td>
+<td>11</td>
+<td>60 lait + 20 fruits</td>
+<td>720 pièces en 15 min</td>
+</tr>
+<tr>
+<td>Crêperie</td>
+<td>12</td>
+<td>40 farine + 30 lait</td>
+<td>690 pièces en 20 min</td>
+</tr>
+<tr>
+<td>Pizzeria</td>
+<td>14</td>
+<td>60 farine + 40 fromage</td>
+<td>1 230 pièces en 30 min</td>
+</tr>
+</tbody></table></section>
+<h3 id="le-train-arrive-des-le-niveau-10">Le train arrive, dès le niveau 10</h3>
+<ul>
+<li>Le corridor ferroviaire longe la Vieille ville. Il s’achète d’un bloc, pour 10 000 pièces.</li>
+<li>La gare se construit en chantier : livre 300 marchandises, puis patiente 15 minutes de travaux.</li>
+<li>Touche la gare pour ouvrir le tableau des départs : Fermes de Millbrook (10 min, 200 marchandises), Vallée des Pins (30 min, 150 fruits) et, dès le niveau 11, Prairies laitières (1 h, 200 lait + 50 fromage).</li>
+<li>Regarde tes trains quitter la ville puis revenir le long de la voie. Un tap sur la gare, ou Collecter, les décharge.</li>
+<li>Le quai supplémentaire (niveau 12) met un deuxième train en circulation.</li>
+</ul>
+<h3 id="approvisionner-des-le-niveau-9">Approvisionner, dès le niveau 9</h3>
+<ul>
+<li>Un troisième bouton rond livre en un tap tous les commerces et ateliers de la ville, en commençant par ceux qui rapportent le plus.</li>
+<li>Collecter s’occupe aussi des ateliers, des trains rentrés et des chantiers terminés.</li>
+</ul>
+<h3 id="premier-monument-la-tour-de-l-horloge-niveau-14">Premier monument : la Tour de l’horloge, niveau 14</h3>
+<ul>
+<li>Elle se construit en chantier : 400 marchandises et 100 farine, puis 20 minutes de travaux sous les échafaudages.</li>
+<li>Une fois inaugurée, elle rapporte 3 000 XP et ajoute 3 % à tous les loyers de la ville.</li>
+</ul>
+<h3 id="les-quartiers-la-vraie-suite-de-ta-ville">Les quartiers, la vraie suite de ta ville</h3>
+<ul>
+<li>Les sections des nouveaux quartiers prolongent maintenant les prix de la ville de base : de 110 000 pièces aux Prés jusqu’à 1 000 000 pour l’île privée.</li>
+<li>Chaque section achetée hors de la ville de base augmente de 3 % le prix des suivantes.</li>
+<li>Acheter une section de quartier rapporte de l’XP : 1 % de son prix.</li>
+<li>Quand les 16 sections de ta ville de base sont achetées, un écran te présente la suite, et un objectif te récompense de 25 000 pièces.</li>
+<li>Les objectifs des quartiers rapportent davantage : 11 000 pièces pour la première section, 35 000 pour trois.</li>
+</ul>
+<h3 id="s-11-autres-nouveautes">11 autres nouveautés</h3>
+<section class="table-wrap" tabindex="0" aria-label="Tableau : 11 autres nouveautés"><table>
+<thead>
+<tr>
+<th scope="col">Nouveauté</th>
+<th scope="col">Niveau</th>
+<th scope="col">Ce qu’elle apporte</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Fraises</td>
+<td>10</td>
+<td>Culture de 30 min, 350 marchandises</td>
+</tr>
+<tr>
+<td>Manège</td>
+<td>10</td>
+<td>150 pièces toutes les 20 min, maisons et commerces proches +10 %</td>
+</tr>
+<tr>
+<td>Horloge de rue</td>
+<td>10</td>
+<td>Décoration, +8 %</td>
+</tr>
+<tr>
+<td>Commissariat</td>
+<td>11</td>
+<td>+150 places, maisons proches +5 %</td>
+</tr>
+<tr>
+<td>Lofts</td>
+<td>12</td>
+<td>45 habitants, 420 pièces toutes les 15 min</td>
+</tr>
+<tr>
+<td>Château d’eau</td>
+<td>12</td>
+<td>Champs et vergers proches poussent 15 % plus vite</td>
+</tr>
+<tr>
+<td>Gloriette</td>
+<td>12</td>
+<td>Décoration, +16 %</td>
+</tr>
+<tr>
+<td>Maïs</td>
+<td>13</td>
+<td>Culture d’1 h, 680 marchandises</td>
+</tr>
+<tr>
+<td>Bureau de poste</td>
+<td>13</td>
+<td>+120 places, commerces proches +8 %</td>
+</tr>
+<tr>
+<td>Résidence</td>
+<td>14</td>
+<td>110 habitants, 1 100 pièces toutes les 30 min</td>
+</tr>
+<tr>
+<td>Jardin de sculptures</td>
+<td>14</td>
+<td>Décoration, +18 %</td>
+</tr>
+</tbody></table></section>
+<p>12 nouveaux objectifs accompagnent tout ce contenu.</p>
+<h3 id="confort-sur-telephone">Confort sur téléphone</h3>
+<ul>
+<li>Les catégories de Construire tiennent sur deux lignes, sans rien de coupé, avec un nouvel onglet Industrie.</li>
+<li>Les boutons ronds prennent moins de place sur l’écran.</li>
+</ul>
+<h2 id="et-ensuite">Et ensuite ?</h2>
+<p>La v1.3 est prévue pour l’industrie et la grande ville, du niveau 15 au niveau 21 : bois, laine, meubles et matériaux, la Zone industrielle et le Centre-ville, de nouvelles destinations pour le train et la banque.</p>
+<p>Merci de faire vivre vos villes, et bonne construction !</p>
+]]></content:encoded>
+    </item>
+  </channel>
+</rss>

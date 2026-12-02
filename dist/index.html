@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WaddleWay : mini-jeux gratuits à jouer dans ton navigateur</title>
+  <meta name="description" content="City builder, vie de pingouin, casino en argent fictif, clicker et stratégie avec des fourmis : cinq mini-jeux gratuits à lancer sans rien installer.">
+  <link rel="canonical" href="https://waddleway.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#DDF0FF">
+  <meta name="color-scheme" content="light">
+
+  <!-- Partage (Open Graph / X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WaddleWay">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:url" content="https://waddleway.com/">
+  <meta property="og:title" content="WaddleWay : cinq mini-jeux à jouer dans ton navigateur">
+  <meta property="og:description" content="Bâtis une ville, fais vivre un pingouin, tente ta chance au casino avec de l'argent fictif, mène une colonie de fourmis ou fais tourner un bureau des objets trouvés. Rien à installer.">
+  <meta property="og:image" content="https://waddleway.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="WaddleWay, avec un aperçu des cinq jeux : Brightburg, Pingouville, Banco, Fourmis et Objets trouvés">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WaddleWay : cinq mini-jeux à jouer dans ton navigateur">
+  <meta name="twitter:description" content="City builder, vie de pingouin, casino en argent fictif, clicker et stratégie avec des fourmis. Rien à installer.">
+  <meta name="twitter:image" content="https://waddleway.com/assets/img/og-image.jpg">
+
+  <!-- Icônes -->
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Blog WaddleWay" href="/blog/feed.xml">
+
+  <!-- Polices auto-hébergées : aucune requête vers un service tiers -->
+  <link rel="preload" href="/assets/fonts/grandstander-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://waddleway.com/#website",
+        "url": "https://waddleway.com/",
+        "name": "WaddleWay",
+        "description": "Cinq mini-jeux gratuits à jouer dans le navigateur : un city builder, une simulation de vie avec des pingouins, un casino en argent fictif, un jeu incrémental et un jeu de stratégie avec des fourmis.",
+        "inLanguage": "fr",
+        "publisher": { "@id": "https://waddleway.com/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://waddleway.com/#organization",
+        "name": "WaddleWay",
+        "url": "https://waddleway.com/",
+        "logo": "https://waddleway.com/icon-512.png"
+      },
+      {
+        "@type": "ItemList",
+        "name": "Les jeux WaddleWay",
+        "numberOfItems": 5,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "VideoGame",
+              "name": "Brightburg",
+              "url": "https://builder.waddleway.com/",
+              "description": "Un city builder : construis ta ville, encaisse les loyers, fais tourner une chaîne de production du champ au comptoir et étends-toi sur onze quartiers, train compris.",
+              "genre": ["City builder", "Gestion"],
+              "inLanguage": ["fr", "en"],
+              "image": "https://waddleway.com/assets/img/games/brightburg-1200.webp",
+              "gamePlatform": "Navigateur web",
+              "applicationCategory": "Game",
+              "operatingSystem": "Tous",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+              "publisher": { "@id": "https://waddleway.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "VideoGame",
+              "name": "Pingouville",
+              "url": "https://penguin.waddleway.com/",
+              "description": "Une simulation de vie avec des pingouins : prends soin de leur humeur et de leurs besoins, meuble et agrandis leur maison, découvre le quartier enneigé.",
+              "genre": ["Simulation de vie"],
+              "image": "https://waddleway.com/assets/img/games/pingouville-1200.webp",
+              "gamePlatform": "Navigateur web",
+              "applicationCategory": "Game",
+              "operatingSystem": "Tous",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+              "publisher": { "@id": "https://waddleway.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "VideoGame",
+              "name": "Banco",
+              "url": "https://casino.waddleway.com/",
+              "description": "Un casino en argent fictif avec sept jeux : blackjack, crash, plinko, mines, dés, Poule mouillée et Joyaux. Aucun dépôt, aucun gain réel.",
+              "genre": ["Casino", "Jeu de cartes"],
+              "image": "https://waddleway.com/assets/img/games/banco-1200.webp",
+              "gamePlatform": "Navigateur web",
+              "applicationCategory": "Game",
+              "operatingSystem": "Tous",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+              "publisher": { "@id": "https://waddleway.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "VideoGame",
+              "name": "Fourmis",
+              "url": "https://fourmis.waddleway.com/",
+              "description": "Un jeu de stratégie et de construction : fais grandir ta colonie de la surface aux galeries, lève une armée et pars à l'attaque.",
+              "genre": ["Stratégie", "Construction"],
+              "image": "https://waddleway.com/assets/img/games/fourmis-1200.webp",
+              "gamePlatform": "Navigateur web",
+              "applicationCategory": "Game",
+              "operatingSystem": "Tous",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+              "publisher": { "@id": "https://waddleway.com/#organization" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "VideoGame",
+              "name": "Objets trouvés",
+              "url": "https://click.waddleway.com/",
+              "description": "Un jeu incrémental (clicker) : fais prospérer le bureau des objets trouvés d'Anselme, embauche des préposés et empile les pièces jusqu'aux milliards.",
+              "genre": ["Jeu incrémental", "Clicker"],
+              "image": "https://waddleway.com/assets/img/games/objets-trouves-1200.webp",
+              "gamePlatform": "Navigateur web",
+              "applicationCategory": "Game",
+              "operatingSystem": "Tous",
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+              "publisher": { "@id": "https://waddleway.com/#organization" }
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Faut-il installer quelque chose ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Non. Chaque jeu s'ouvre dans ton navigateur, à sa propre adresse : builder.waddleway.com, penguin.waddleway.com, casino.waddleway.com, fourmis.waddleway.com et click.waddleway.com." }
+          },
+          {
+            "@type": "Question",
+            "name": "Les jeux sont-ils gratuits ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Oui, les cinq jeux sont gratuits." }
+          },
+          {
+            "@type": "Question",
+            "name": "Banco utilise-t-il de l'argent réel ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Non. Le solde de Banco est entièrement fictif : on ne peut ni déposer ni retirer d'argent, et les gains n'ont aucune valeur en dehors du jeu." }
+          },
+          {
+            "@type": "Question",
+            "name": "Pourquoi WaddleWay ?",
+            "acceptedAnswer": { "@type": "Answer", "text": "En anglais, « to waddle » veut dire se dandiner, comme un pingouin. WaddleWay, c'est le chemin qu'il trace d'un jeu à l'autre." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Certains pingouins préfèrent les montagnes. -->
+  <a class="skip" href="#jeux">Aller directement aux jeux</a>
+
+  <header class="top">
+    <div class="wrap top__inner">
+      <a class="brand" href="/" aria-label="WaddleWay, accueil">
+        <svg class="brand__mark" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="33" r="30" fill="#23203F"/>
+          <path d="M32 22c-4-6-14-7-18 1-3 6-3 15-2 22 1 9 9 15 20 15s19-6 20-15c1-7 1-16-2-22-4-8-14-7-18-1z" fill="#fff"/>
+          <circle cx="23.5" cy="34" r="3.6" fill="#23203F"/>
+          <circle cx="40.5" cy="34" r="3.6" fill="#23203F"/>
+          <path d="M26 41.5c3-3 9-3 12 0-1 4.5-3.5 7-6 7s-5-2.5-6-7z" fill="#FF9B21" stroke="#23203F" stroke-width="2.4" stroke-linejoin="round"/>
+        </svg>
+        <span class="wordmark" aria-hidden="true"><span>W</span><span>a</span><span>d</span><span>d</span><span>l</span><span>e</span><span>W</span><span>a</span><span>y</span></span>
+      </a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="#jeux">Les jeux</a>
+        <a href="/blog/">Blog</a>
+        <a class="nav__faq" href="#questions">Questions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__inner">
+        <div class="hero__text">
+          <h1 id="hero-title">Cinq <span class="nowrap">mini-jeux</span> <span class="nowrap">à jouer</span> dans ton navigateur</h1>
+          <p class="hero__lede">Bâtis une ville, fais vivre un pingouin à Pingouville, tente ta chance au casino avec de l'argent fictif, mène une colonie de fourmis au combat ou fais tourner un bureau des objets trouvés. Rien à installer&nbsp;: choisis un jeu et lance-toi.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#jeux">Voir les jeux</a>
+            <a class="btn btn--quiet" href="#jeux" data-random>Jouer au hasard</a>
+          </div>
+        </div>
+
+        <div class="hero__art" data-penguin-stage>
+          <svg class="penguin" viewBox="0 0 220 250" width="300" height="341" role="img" aria-label="Le pingouin de WaddleWay">
+            <g class="penguin__mountains">
+              <path d="M-28 176 6 128l20 22 34-56 26 38 18-26 34 52 22-30 30 48 34-30 24 36z" fill="#C3D5EE"/>
+              <path d="M60 94l-11 18 7-3 5 5 6-5 6 2zM190 118l-8 11 5-1 4 4 4-3 5 1z" fill="#fff"/>
+              <path d="M-28 176l40-30 22 18 30-30 30 32 26-22 34 26 26-16 38 22z" fill="#A6BCDD"/>
+              <path d="M-40 176h300v8c-80 6-220 6-300 0z" fill="#F2F8FF"/>
+            </g>
+            <ellipse class="penguin__shadow" cx="110" cy="236" rx="86" ry="12" fill="#B7D7F0"/>
+            <g class="penguin__walker">
+              <g class="penguin__body">
+                <path d="M44 118c-18 16-26 42-20 60 12-2 24-18 30-38z" fill="#23203F"/>
+                <path d="M176 118c18 16 26 42 20 60-12-2-24-18-30-38z" fill="#23203F"/>
+                <path d="M110 20c-44 0-68 36-68 90v34c0 42 28 70 68 70s68-28 68-70v-34c0-54-24-90-68-90z" fill="#23203F"/>
+                <path d="M110 64c-10-15-36-18-46 3-7 15-7 38-5 56 1 40 22 80 51 80s50-40 51-80c2-18 2-41-5-56-10-21-36-18-46-3z" fill="#fff"/>
+                <circle cx="88" cy="92" r="7.5" fill="#23203F"/><circle cx="90.6" cy="89.4" r="2.4" fill="#fff"/>
+                <circle cx="132" cy="92" r="7.5" fill="#23203F"/><circle cx="134.6" cy="89.4" r="2.4" fill="#fff"/>
+                <ellipse cx="76" cy="111" rx="8.5" ry="5" fill="#FFB8A6"/>
+                <ellipse cx="144" cy="111" rx="8.5" ry="5" fill="#FFB8A6"/>
+                <path d="M97 104c5-5 21-5 26 0-2 9-8 14-13 14s-11-5-13-14z" fill="#FF9B21" stroke="#23203F" stroke-width="4" stroke-linejoin="round"/>
+                <path class="penguin__back" d="M110 20c-44 0-68 36-68 90v34c0 42 28 70 68 70s68-28 68-70v-34c0-54-24-90-68-90z" fill="#23203F"/>
+              </g>
+              <path class="penguin__foot penguin__foot--l" d="M70 226c-2-11 8-19 20-19s20 9 18 19c-1 4-37 5-38 0z" fill="#FF9B21" stroke="#23203F" stroke-width="5" stroke-linejoin="round"/>
+              <path class="penguin__foot penguin__foot--r" d="M112 226c-2-10 6-19 18-19s22 8 20 19c-1 4-37 5-38 0z" fill="#FF9B21" stroke="#23203F" stroke-width="5" stroke-linejoin="round"/>
+            </g>
+          </svg>
+          <p class="hero__whisper" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="trail trail--hero" data-trail data-from="0.79" data-to="0.12" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="games" id="jeux" aria-labelledby="jeux-title">
+      <div class="wrap">
+        <div class="games__head">
+          <h2 id="jeux-title">Les jeux</h2>
+          <p>Chaque jeu a sa propre adresse et se lance directement dans ton navigateur.</p>
+        </div>
+
+        <article class="game theme--brightburg" id="brightburg" aria-labelledby="brightburg-title">
+          <a class="game__shot" href="https://builder.waddleway.com/" tabindex="-1" aria-hidden="true">
+            <img src="/assets/img/games/brightburg-720.webp"
+                 srcset="/assets/img/games/brightburg-720.webp 720w, /assets/img/games/brightburg-1200.webp 1200w"
+                 sizes="(min-width: 900px) 560px, 92vw"
+                 width="1200" height="750" decoding="async"
+                 alt="Capture de Brightburg : une petite ville en vue isométrique avec une mairie, des maisons, un commerce, des champs et des routes, entourée de terrains à vendre">
+          </a>
+          <div class="game__body">
+            <h3 id="brightburg-title">Brightburg</h3>
+            <p class="game__kind">City builder</p>
+            <p>Trace des routes, construis maisons, commerces et mairie, puis encaisse les loyers. Au fil des niveaux, ta ville s'étend sur onze quartiers, accueille le train et fait tourner toute une chaîne de production, du champ jusqu'à la pizzeria.</p>
+            <ul class="game__points">
+              <li>Un monde de 16 × 16 sections, du lac jusqu'à la mer</li>
+              <li>Fermes, moulin, fromagerie et commerces à approvisionner</li>
+              <li>Une gare et des trains qui rapportent des marchandises</li>
+            </ul>
+            <div class="game__cta">
+              <a class="btn btn--game" href="https://builder.waddleway.com/" data-game="Brightburg">Jouer à Brightburg</a>
+              <span class="game__url">builder.waddleway.com</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="trail" data-trail data-from="0.72" data-to="0.28" aria-hidden="true"></div>
+
+        <article class="game game--flip theme--pingouville" id="pingouville" aria-labelledby="pingouville-title">
+          <a class="game__shot" href="https://penguin.waddleway.com/" tabindex="-1" aria-hidden="true">
+            <img src="/assets/img/games/pingouville-720.webp"
+                 srcset="/assets/img/games/pingouville-720.webp 720w, /assets/img/games/pingouville-1200.webp 1200w"
+                 sizes="(min-width: 900px) 560px, 92vw"
+                 width="1200" height="750" loading="lazy" decoding="async"
+                 alt="Capture de Pingouville : la maison de Câline Givré en vue 3D, avec cuisine, chambre, salle de bain et salon, au milieu d'un quartier enneigé">
+          </a>
+          <div class="game__body">
+            <h3 id="pingouville-title">Pingouville</h3>
+            <p class="game__kind">Simulation de vie</p>
+            <p>Prends soin d'un pingouin au quotidien&nbsp;: veille sur son humeur et ses besoins, meuble sa maison, agrandis-la pièce par pièce et découvre le quartier enneigé qui l'entoure.</p>
+            <ul class="game__points">
+              <li>Une humeur et des besoins à surveiller au fil des journées</li>
+              <li>Des meubles à acheter et une maison à construire</li>
+              <li>Le temps à mettre en pause ou en accéléré</li>
+            </ul>
+            <div class="game__cta">
+              <a class="btn btn--game" href="https://penguin.waddleway.com/" data-game="Pingouville">Jouer à Pingouville</a>
+              <span class="game__url">penguin.waddleway.com</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="trail" data-trail data-from="0.28" data-to="0.72" aria-hidden="true"></div>
+
+        <article class="game theme--banco" id="banco" aria-labelledby="banco-title">
+          <a class="game__shot" href="https://casino.waddleway.com/" tabindex="-1" aria-hidden="true">
+            <img src="/assets/img/games/banco-720.webp"
+                 srcset="/assets/img/games/banco-720.webp 720w, /assets/img/games/banco-1200.webp 1200w"
+                 sizes="(min-width: 900px) 560px, 92vw"
+                 width="1200" height="750" loading="lazy" decoding="async"
+                 alt="Capture de Banco : l'accueil du casino avec un solde fictif de 945 € et les jeux Blackjack, Crash, Plinko, Mines, Poule mouillée, Joyaux et Dés">
+          </a>
+          <div class="game__body">
+            <h3 id="banco-title">Banco</h3>
+            <p class="game__kind">Casino en argent fictif</p>
+            <p>Sept jeux pour faire grimper ton solde&nbsp;: blackjack, crash, plinko, mines, dés, Poule mouillée et Joyaux. Bats ton record et grimpe de palier en palier.</p>
+            <ul class="game__points">
+              <li>Un blackjack à six paquets, avec un entraîneur au comptage de cartes</li>
+              <li>Crash, Plinko et Mines avec 99&nbsp;% de retour au joueur</li>
+              <li>Argent virtuel uniquement&nbsp;: aucun dépôt, aucun gain réel</li>
+            </ul>
+            <div class="game__cta">
+              <a class="btn btn--game" href="https://casino.waddleway.com/" data-game="Banco">Jouer à Banco</a>
+              <span class="game__url">casino.waddleway.com</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="trail" data-trail data-from="0.72" data-to="0.28" aria-hidden="true"></div>
+
+        <article class="game game--flip theme--fourmis" id="fourmis" aria-labelledby="fourmis-title">
+          <a class="game__shot" href="https://fourmis.waddleway.com/" tabindex="-1" aria-hidden="true">
+            <img src="/assets/img/games/fourmis-720.webp"
+                 srcset="/assets/img/games/fourmis-720.webp 720w, /assets/img/games/fourmis-1200.webp 1200w"
+                 sizes="(min-width: 900px) 560px, 92vw"
+                 width="1200" height="750" loading="lazy" decoding="async"
+                 alt="Capture de Fourmis : un jardin isométrique sous la pluie avec une fourmilière, des fleurs, des champignons et des fourmis au travail">
+          </a>
+          <div class="game__body">
+            <h3 id="fourmis-title">Fourmis</h3>
+            <p class="game__kind">Stratégie et construction</p>
+            <p>Fais grandir ta colonie, de la surface jusqu'au fond des galeries. Récolte les ressources du jardin, construis tes chambres et lève une armée avant de partir à l'attaque.</p>
+            <ul class="game__points">
+              <li>Une surface et des galeries souterraines à aménager</li>
+              <li>Une météo qui change, averses comprises</li>
+              <li>Des objectifs pour guider ta colonie pas à pas</li>
+            </ul>
+            <div class="game__cta">
+              <a class="btn btn--game" href="https://fourmis.waddleway.com/" data-game="Fourmis">Jouer à Fourmis</a>
+              <span class="game__url">fourmis.waddleway.com</span>
+            </div>
+          </div>
+        </article>
+
+        <div class="trail" data-trail data-from="0.28" data-to="0.72" aria-hidden="true"></div>
+
+        <article class="game theme--objets-trouves" id="objets-trouves" aria-labelledby="objets-title">
+          <a class="game__shot" href="https://click.waddleway.com/" tabindex="-1" aria-hidden="true">
+            <img src="/assets/img/games/objets-trouves-720.webp"
+                 srcset="/assets/img/games/objets-trouves-720.webp 720w, /assets/img/games/objets-trouves-1200.webp 1200w"
+                 sizes="(min-width: 900px) 560px, 92vw"
+                 width="1200" height="750" loading="lazy" decoding="async"
+                 alt="Capture d'Objets trouvés : le comptoir d'Anselme et les rayons chaussettes orphelines, parapluies du métro, trousseaux de clés et lunettes, avec 461,5 milliards de pièces">
+          </a>
+          <div class="game__body">
+            <h3 id="objets-title">Objets trouvés</h3>
+            <p class="game__kind">Jeu incrémental</p>
+            <p>Anselme tient le bureau des objets trouvés depuis toujours. Range les chaussettes orphelines, les parapluies du métro et les chats fugueurs, embauche des préposés qui travaillent pour toi et regarde les pièces s'empiler jusqu'aux milliards.</p>
+            <ul class="game__points">
+              <li>Des rayons à développer, des chaussettes aux valises</li>
+              <li>Des préposés qui font tourner le bureau sans toi</li>
+              <li>Des paliers qui doublent la cadence</li>
+            </ul>
+            <div class="game__cta">
+              <a class="btn btn--game" href="https://click.waddleway.com/" data-game="Objets trouvés">Jouer aux Objets trouvés</a>
+              <span class="game__url">click.waddleway.com</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- blog:latest -->
+    <section class="news" aria-labelledby="news-title">
+      <div class="wrap">
+        <div class="news__head">
+          <h2 id="news-title">Du côté du blog</h2>
+          <a class="news__all" href="/blog/">Tous les articles</a>
+        </div>
+        <div class="post-list post-list--flush"><article class="post-card theme--brightburg">
+        <div class="post-card__img">
+          <img src="/assets/img/games/brightburg-720.webp" srcset="/assets/img/games/brightburg-720.webp 720w, /assets/img/games/brightburg-1200.webp 1200w"
+               sizes="(min-width: 900px) 420px, 92vw"
+               width="1200" height="750" loading="lazy" decoding="async" alt="">
+        </div>
+        <div class="post-card__body">
+          <p class="post-meta"><span class="tag">Brightburg</span><time datetime="2026-12-02">2 décembre 2026</time></p>
+          <h3 class="post-card__title"><a href="/blog/brightburg-v1-1-et-v1-2/">Brightburg — Notes de mise à jour v1.1 et v1.2</a></h3>
+          <p class="post-card__desc">Brightburg passe en v1.2 : un monde seize fois plus grand, le train, de nouvelles fermes et toute une économie de production, du champ jusqu'au comptoir.</p>
+        </div>
+      </article></div>
+      </div>
+    </section>
+    <!-- /blog:latest -->
+
+    <section class="faq" id="questions" aria-labelledby="faq-title">
+      <div class="wrap faq__inner">
+        <h2 id="faq-title">Questions fréquentes</h2>
+        <div class="faq__list">
+          <details>
+            <summary>Faut-il installer quelque chose&nbsp;?</summary>
+            <p>Non. Chaque jeu s'ouvre dans ton navigateur, à sa propre adresse&nbsp;: <a href="https://builder.waddleway.com/">builder.waddleway.com</a>, <a href="https://penguin.waddleway.com/">penguin.waddleway.com</a>, <a href="https://casino.waddleway.com/">casino.waddleway.com</a>, <a href="https://fourmis.waddleway.com/">fourmis.waddleway.com</a> et <a href="https://click.waddleway.com/">click.waddleway.com</a>.</p>
+          </details>
+          <details>
+            <summary>Les jeux sont-ils gratuits&nbsp;?</summary>
+            <p>Oui, les cinq jeux sont gratuits.</p>
+          </details>
+          <details>
+            <summary>Banco utilise-t-il de l'argent réel&nbsp;?</summary>
+            <p>Non. Le solde de Banco est entièrement fictif&nbsp;: on ne peut ni déposer ni retirer d'argent, et les gains n'ont aucune valeur en dehors du jeu.</p>
+          </details>
+          <details>
+            <summary>Pourquoi «&nbsp;WaddleWay&nbsp;»&nbsp;?</summary>
+            <p>En anglais, <i lang="en">to waddle</i> veut dire se dandiner, comme un pingouin (ou un manchot, pour les puristes). WaddleWay, c'est le chemin qu'il trace d'un jeu à l'autre.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot-site">
+    <div class="wrap foot-site__inner">
+      <div class="foot-site__brand">
+        <p class="foot-site__name">WaddleWay</p>
+        <p>Cinq mini-jeux, un seul chemin.</p>
+      </div>
+      <nav aria-label="Plan du site">
+        <ul class="foot-site__links">
+          <li><a href="https://builder.waddleway.com/">Brightburg</a></li>
+          <li><a href="https://penguin.waddleway.com/">Pingouville</a></li>
+          <li><a href="https://casino.waddleway.com/">Banco</a></li>
+          <li><a href="https://fourmis.waddleway.com/">Fourmis</a></li>
+          <li><a href="https://click.waddleway.com/">Objets trouvés</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="wrap foot-site__legal">
+      <p>© <span data-year>2026</span> WaddleWay</p>
+      <p>Ce site n'utilise ni cookie ni traceur.</p>
+      <a class="why" href="https://why.waddleway.com/" aria-label="Mais pourquoi ?">
+        <svg viewBox="0 0 64 26" width="64" height="26" aria-hidden="true" focusable="false">
+          <g fill="currentColor">
+            <ellipse cx="4" cy="22" rx="1.6" ry="2.1" transform="rotate(70 4 22)"/>
+            <ellipse cx="10" cy="19" rx="1.6" ry="2.1" transform="rotate(70 10 19)"/>
+            <ellipse cx="16" cy="21.5" rx="1.6" ry="2.1" transform="rotate(70 16 21.5)"/>
+            <ellipse cx="22" cy="18.5" rx="1.6" ry="2.1" transform="rotate(70 22 18.5)"/>
+            <path d="M28 25 41 7l6 8 5-6 12 16z"/>
+          </g>
+          <path d="M41 7l3.6 5-2-.6-1.8 1.4-1.7-1.6z" fill="#DDF0FF"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
