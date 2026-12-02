@@ -7,6 +7,7 @@
 // Utilisation : npm run build
 
 import { readFile, writeFile, mkdir, readdir, cp, rm, access } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { Marked } from "marked";
@@ -129,6 +130,7 @@ async function loadPosts() {
       if (!data[key]) fail(`${file} : le champ « ${key} » est obligatoire.`);
     }
     if (!/^\d{4}-\d{2}-\d{2}$/.test(data.date)) fail(`${file} : la date doit être au format AAAA-MM-JJ.`);
+    if (data.time && !/^\d{2}:\d{2}$/.test(data.time)) fail(`${file} : l'heure doit être au format HH:MM (ex. 14:30).`);
     if (data.updated && !/^\d{4}-\d{2}-\d{2}$/.test(data.updated))
       fail(`${file} : « updated » doit être au format AAAA-MM-JJ.`);
     if (data.game && !GAMES[data.game])
@@ -170,8 +172,25 @@ async function loadPosts() {
     });
   }
 
-  // Du plus récent au plus ancien
-  return posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.slug.localeCompare(b.slug)));
+  // Du plus récent au plus ancien. Le même jour, l'heure (champ « time ») départage.
+  const key = (p) => `${p.date}T${p.time || "00:00"}`;
+  return posts.sort((a, b) => (key(a) < key(b) ? 1 : key(a) > key(b) ? -1 : a.slug.localeCompare(b.slug)));
+}
+
+/* ---------- Heure de publication (fuseau de Bruxelles) ---------- */
+
+const TIMEZONE = "Europe/Brussels";
+
+// Date de publication complète : date + heure locale (08:00 par défaut), convertie en UTC.
+function publishedAt(p) {
+  const local = `${p.date}T${p.time || "08:00"}:00`;
+  const guess = new Date(local + "Z");
+  const name = new Intl.DateTimeFormat("en-US", { timeZone: TIMEZONE, timeZoneName: "shortOffset" })
+    .formatToParts(guess)
+    .find((part) => part.type === "timeZoneName").value; // ex. « GMT+1 »
+  const m = name.match(/GMT([+-])(\d{1,2})(?::(\d{2}))?/);
+  const offsetMin = m ? (m[1] === "-" ? -1 : 1) * (Number(m[2]) * 60 + Number(m[3] || 0)) : 0;
+  return new Date(guess.getTime() - offsetMin * 60000);
 }
 
 /* ---------- Flux RSS ---------- */
@@ -183,7 +202,7 @@ function rss(posts) {
       <title>${esc(p.title)}</title>
       <link>${SITE.url}${p.path}</link>
       <guid isPermaLink="true">${SITE.url}${p.path}</guid>
-      <pubDate>${new Date(p.date + "T08:00:00Z").toUTCString()}</pubDate>
+      <pubDate>${publishedAt(p).toUTCString()}</pubDate>
       <description>${esc(p.description)}</description>
       <content:encoded><![CDATA[${p.html.replace(/]]>/g, "]]]]><![CDATA[>")}]]></content:encoded>
     </item>`
@@ -197,7 +216,7 @@ function rss(posts) {
     <description>${esc(SITE.blog.description)}</description>
     <language>fr</language>
     <atom:link href="${SITE.url}${SITE.blog.path}feed.xml" rel="self" type="application/rss+xml"/>
-${posts[0] ? `    <lastBuildDate>${new Date(posts[0].date + "T08:00:00Z").toUTCString()}</lastBuildDate>\n` : ""}${items}
+${posts[0] ? `    <lastBuildDate>${publishedAt(posts[0]).toUTCString()}</lastBuildDate>\n` : ""}${items}
   </channel>
 </rss>
 `;
@@ -235,6 +254,35 @@ ${gameImages}
 ${urls.join("\n")}
 </urlset>
 `;
+}
+
+/* ---------- Versions du CSS et du JS ---------- */
+// Ajoute ?v=<empreinte> aux liens vers style.css et main.js dans toutes les pages :
+// après une modification, les navigateurs téléchargent la nouvelle version au lieu
+// de garder l'ancienne en cache.
+
+async function htmlFiles(dir) {
+  const out = [];
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...(await htmlFiles(full)));
+    else if (entry.name.endsWith(".html")) out.push(full);
+  }
+  return out;
+}
+
+async function fingerprint() {
+  const assets = ["/assets/css/style.css", "/assets/js/main.js"];
+  const versions = {};
+  for (const a of assets) {
+    const content = await readFile(path.join(DIST, a));
+    versions[a] = createHash("sha256").update(content).digest("hex").slice(0, 10);
+  }
+  for (const file of await htmlFiles(DIST)) {
+    let html = await readFile(file, "utf8");
+    for (const a of assets) html = html.split(`"${a}"`).join(`"${a}?v=${versions[a]}"`);
+    await writeFile(file, html);
+  }
 }
 
 /* ---------- Construction ---------- */
@@ -275,6 +323,8 @@ async function build() {
     indexFile,
     home.replace(re, `<!-- blog:latest -->\n    ${homeNews(posts.slice(0, SITE.latestOnHome))}\n    <!-- /blog:latest -->`)
   );
+
+  await fingerprint();
 
   console.log(`  ✓ /blog/, flux RSS, sitemap et accueil`);
   console.log(`\n${posts.length} article(s) publié(s) dans dist/ en ${Date.now() - t0} ms.`);
